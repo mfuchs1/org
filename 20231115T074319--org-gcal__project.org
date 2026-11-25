@@ -948,4 +948,26 @@ Parterre Rechts - Reihe 7 Sitz 21
 <2026-11-17 Di 18:30-19:00>
 :END:
 
+* Adventkranzsegnung
+:PROPERTIES:
+:calendar-id: matthiasfuchs01@gmail.com
+:org-gcal-managed: org
+:ETag:     "3590832313958846"
+:entry-id: qe69c6t69ipoo1i5uhbic0d000/matthiasfuchs01@gmail.com
+:END:
+:org-gcal:
+<2026-11-27 Fr 10:00-11:00>
+:END:
+
+* Supplierstunde 3a BE
+:PROPERTIES:
+:calendar-id: matthiasfuchs01@gmail.com
+:org-gcal-managed: org
+:ETag:     "3591195034610014"
+:entry-id: as6kb58cn2bab00h236irnecoc/matthiasfuchs01@gmail.com
+:END:
+:org-gcal:
+<2026-11-25 Mi 11:40-12:30>
+:END:
+
 

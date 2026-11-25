@@ -45,7 +45,7 @@ Mir fehlen noch die Zugangsdaten zu Teams, Webunti, Email, SchoolFox;
 <%%(memq (calendar-day-of-week date) '(6))>
     
 ** Bibel lesen (Podcast) 16:30-17:00
-SCHEDULED: <2026-11-20 Fr .+1d>
+SCHEDULED: <2026-11-25 Mi .+1d>
 :PROPERTIES:
 :LAST_REPEAT: [2026-11-15 So 16:01]
 :END:
@@ -87,7 +87,7 @@ SCHEDULED: <2026-11-20 Fr .+1d>
 :END:
 
 ** Beten / Lesen 20:00-21:00
-SCHEDULED: <2026-11-20 Fr .+1d>
+SCHEDULED: <2026-11-25 Mi .+1d>
 :PROPERTIES:
 :LAST_REPEAT: [2026-11-15 So 16:01]
 :END:
@@ -168,7 +168,7 @@ Hier der neue Stundenplan in Mattsee:
 [[denote:20260820T225651][C Klasse 2026-30 Mattsee]]
 
 *** 4a 10:40-11:30                                                     :4a:
-<%%(org-class 2026 9 14 2027 7 5 1 45)>
+<%%(org-class 2026 9 14 2027 7 5 1 48)>
 [[denote:20260820T230027][A Klasse 2023-27 Mattsee]]
 
 *** 3b 11:40-12:30                                                     :3b:
@@ -186,7 +186,7 @@ Hier der neue Stundenplan in Mattsee:
 [[denote:20260820T225431][B Klasse 2026-30 Mattsee]]
 
 *** 4b 09:45-10:35                                                     :4b:
-<%%(org-class 2026 9 15 2027 7 6 2 44)>
+<%%(org-class 2026 9 15 2027 7 6 2 48)>
 [[denote:20260820T230122][B Klasse 2023-27 Mattsee]]
 
 *** 2c 10:40-11:30                                                     :2c:
@@ -212,7 +212,7 @@ Hier der neue Stundenplan in Mattsee:
 <%%(org-class 2026 9 16 2027 7 7 3 44)>
 
 *** 4a 11:40-12:30                                                     :4a:
-<%%(org-class 2026 9 16 2027 7 7 3 44)>
+<%%(org-class 2026 9 16 2027 7 7 3 48)>
 [[denote:20260820T230027][A Klasse 2023-27 Mattsee]]
 
 *** 3a 12:35-13:25                                                     :3a:
