@@ -12,122 +12,6 @@
 #+STARTUP: showall
 #+export_file_name: ~/Documents/exports/Agenda.html
 
-Mir fehlen noch die Zugangsdaten zu Teams, Webunti, Email, SchoolFox; 
-
-
-* Tagesablauf Ferien 2026
-:PROPERTIES:
-:CATEGORY: home
-:END:
-
-** Sport (mit Kindern) 09:00-10:30
-<%%(memq (calendar-day-of-week date) '(6))>
-:PROPERTIES:
-:LAST_REPEAT: [2026-09-14 Mo 13:53]
-:END:
-:LOGBOOK:
-- State "DONE"       from              [2026-09-14 Mo 13:53]
-- State "DONE"       from              [2026-09-07 Mo 22:55]
-- State "DONE"       from              [2026-09-02 Mi 14:21]
-- State "DONE"       from              [2026-08-25 Di 16:56]
-- State "DONE"       from              [2026-08-23 So 20:55]
-- State "DONE"       from              [2026-08-20 Do 11:32]
-- State "DONE"       from              [2026-08-07 Fr 10:11]
-- State "DONE"       from              [2026-08-04 Di 20:46]
-- State "DONE"       from              [2026-08-03 Mo 12:26]
-- State "DONE"       from              [2026-08-02 So 23:21]
-- State "DONE"       from              [2026-07-27 Mo 15:41]
-- State "DONE"       from              [2026-07-26 So 01:24]
-- State "DONE"       from              [2026-07-24 Fr 14:53]
-:END:
-
-** Sport (alleine) 14:30-16:00
-<%%(memq (calendar-day-of-week date) '(6))>
-    
-** Bibel lesen (Podcast) 16:30-17:00
-SCHEDULED: <2026-11-25 Mi .+1d>
-:PROPERTIES:
-:LAST_REPEAT: [2026-11-15 So 16:01]
-:END:
-:LOGBOOK:
-- State "DONE"       from              [2026-11-15 So 16:01]
-- State "DONE"       from              [2026-11-12 Do 10:43]
-- State "DONE"       from              [2026-11-11 Mi 07:39]
-- State "DONE"       from              [2026-11-10 Di 08:18]
-- State "DONE"       from              [2026-11-05 Do 07:30]
-- State "DONE"       from              [2026-11-03 Di 07:34]
-- State "DONE"       from              [2026-10-31 Sa 15:35]
-- State "DONE"       from              [2026-10-26 Mo 11:38]
-- State "DONE"       from              [2026-10-23 Fr 09:23]
-- State "DONE"       from              [2026-10-21 Mi 08:31]
-- State "DONE"       from              [2026-10-19 Mo 07:38]
-- State "DONE"       from              [2026-10-16 Fr 09:43]
-- State "DONE"       from              [2026-10-14 Mi 07:22]
-- State "DONE"       from              [2026-10-12 Mo 07:31]
-- State "DONE"       from              [2026-10-09 Fr 10:32]
-- State "DONE"       from              [2026-10-07 Mi 07:44]
-- State "DONE"       from              [2026-10-05 Mo 07:41]
-- State "DONE"       from              [2026-10-02 Fr 09:24]
-- State "DONE"       from              [2026-09-30 Mi 08:24]
-- State "DONE"       from              [2026-09-27 So 17:09]
-- State "DONE"       from              [2026-09-25 Fr 09:12]
-- State "DONE"       from              [2026-09-22 Di 08:18]
-- State "DONE"       from              [2026-09-20 So 20:01]
-- State "DONE"       from              [2026-09-16 Mi 07:39]
-- State "DONE"       from              [2026-09-14 Mo 13:53]
-- State "DONE"       from              [2026-09-07 Mo 22:55]
-- State "DONE"       from              [2026-09-02 Mi 14:21]
-- State "DONE"       from              [2026-08-25 Di 16:57]
-- State "DONE"       from              [2026-08-23 So 20:55]
-- State "DONE"       from              [2026-08-20 Do 11:32]
-- State "DONE"       from              [2026-08-07 Fr 10:11]
-- State "DONE"       from              [2026-08-04 Di 20:45]
-- State "DONE"       from              [2026-08-02 So 23:21]
-- State "DONE"       from              [2026-07-26 So 01:24]
-:END:
-
-** Beten / Lesen 20:00-21:00
-SCHEDULED: <2026-11-25 Mi .+1d>
-:PROPERTIES:
-:LAST_REPEAT: [2026-11-15 So 16:01]
-:END:
-:LOGBOOK:
-- State "DONE"       from              [2026-11-15 So 16:01]
-- State "DONE"       from              [2026-11-12 Do 10:43]
-- State "DONE"       from              [2026-11-11 Mi 07:40]
-- State "DONE"       from              [2026-11-10 Di 08:18]
-- State "DONE"       from              [2026-11-05 Do 07:31]
-- State "DONE"       from              [2026-11-03 Di 07:34]
-- State "DONE"       from              [2026-10-31 Sa 15:35]
-- State "DONE"       from              [2026-10-26 Mo 11:38]
-- State "DONE"       from              [2026-10-23 Fr 09:23]
-- State "DONE"       from              [2026-10-21 Mi 08:31]
-- State "DONE"       from              [2026-10-19 Mo 07:38]
-- State "DONE"       from              [2026-10-16 Fr 09:43]
-- State "DONE"       from              [2026-10-14 Mi 07:22]
-- State "DONE"       from              [2026-10-12 Mo 07:31]
-- State "DONE"       from              [2026-10-09 Fr 10:32]
-- State "DONE"       from              [2026-10-07 Mi 07:44]
-- State "DONE"       from              [2026-10-05 Mo 07:41]
-- State "DONE"       from              [2026-10-02 Fr 09:24]
-- State "DONE"       from              [2026-09-30 Mi 08:24]
-- State "DONE"       from              [2026-09-27 So 17:10]
-- State "DONE"       from              [2026-09-25 Fr 09:12]
-- State "DONE"       from              [2026-09-22 Di 08:18]
-- State "DONE"       from              [2026-09-20 So 20:01]
-- State "DONE"       from              [2026-09-16 Mi 07:39]
-- State "DONE"       from              [2026-09-14 Mo 13:54]
-- State "DONE"       from              [2026-09-07 Mo 22:55]
-- State "DONE"       from              [2026-09-02 Mi 14:22]
-- State "DONE"       from              [2026-08-25 Di 16:57]
-- State "DONE"       from              [2026-08-23 So 20:55]
-- State "DONE"       from              [2026-08-20 Do 11:32]
-- State "DONE"       from              [2026-08-07 Fr 10:11]
-- State "DONE"       from              [2026-08-04 Di 20:45]
-- State "DONE"       from              [2026-08-02 So 23:21]
-- State "DONE"       from              [2026-07-26 So 01:24]
-:END:
-
 * Pausenaufsicht
 :PROPERTIES:
 :CATEGORY: pause
@@ -156,27 +40,27 @@ Worauf ist zu achten?
 Hier der neue Stundenplan in Mattsee:
 
 *** 1b 07:45-08:35                                                     :1b:
-<%%(org-class 2026 9 14 2027 7 5 1 45)>
+<%%(org-class 2026 9 14 2027 7 5 1 49)>
 [[denote:20260820T225431][B Klasse 2026-30 Mattsee]]
 
 *** 2a 08:40-09:30                                                     :2a:
-<%%(org-class 2026 9 14 2027 7 5 1 45)>
+<%%(org-class 2026 9 14 2027 7 5 1 49)>
 [[denote:20260820T225753][A Klasse 2025-29 Mattsee]]
 
 *** 1c 09:45-10:35                                                     :1c:
-<%%(org-class 2026 9 14 2027 7 5 1 45)>
+<%%(org-class 2026 9 14 2027 7 5 1 49)>
 [[denote:20260820T225651][C Klasse 2026-30 Mattsee]]
 
 *** 4a 10:40-11:30                                                     :4a:
-<%%(org-class 2026 9 14 2027 7 5 1 48)>
+<%%(org-class 2026 9 14 2027 7 5 1 49)>
 [[denote:20260820T230027][A Klasse 2023-27 Mattsee]]
 
 *** 3b 11:40-12:30                                                     :3b:
-<%%(org-class 2026 9 14 2027 7 5 1 45)>
+<%%(org-class 2026 9 14 2027 7 5 1 49)>
 [[denote:20260820T225912][B Klasse 2024-28 Mattsee]]
 
 *** 3c 12:35-13:25                                                     :3c:
-<%%(org-class 2026 9 14 2027 7 5 1 45)>
+<%%(org-class 2026 9 14 2027 7 5 1 49)>
 [[denote:20250913T110554][C Klasse 2024-28 Mattsee]]
 
 ** Dienstag
@@ -254,7 +138,7 @@ Hier der neue Stundenplan in Mattsee:
 ** Freitag
 
 *** 1a 11:40-12:30                                                     :1a:
-<%%(org-class 2026 9 18 2027 7 9 5 44)>
+<%%(org-class 2026 9 18 2027 7 9 5 50)>
 [[denote:20260820T225259][A Klasse 2026-30 Mattsee]]
 
 

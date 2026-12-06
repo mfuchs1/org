@@ -12,14 +12,7 @@
 #+STARTUP: showall
 #+export_file_name: ~/Documents/exports/Tasks.html
 
-Hier ein Text.
-
-
-* All Tasks
-:PROPERTIES:
-:CATEGORY: TODO
-:CUSTOM_ID: h:ace38b83-beb1-4db2-9872-936865a20b7c
-:END:
+* Inbox
 
 ** TODO [#A] ~denote-journal-new-entry~                             :privat:
 :PROPERTIES:
@@ -56,56 +49,164 @@ CLOSED: [2026-11-10 Di 08:19] DEADLINE: <2026-11-08 So 20:00>
 - State "DONE"       from "TODO"       [2026-11-10 Di 08:19]
 :END:
 
-
-
-* Wishlist
-:PROPERTIES:
-:CATEGORY: wishlist
+** DONE Scheduled
+CLOSED: [2026-11-30 Mo 07:37] SCHEDULED: <2026-11-27 Fr 23:00>
+:LOGBOOK:
+- State "DONE"       from              [2026-11-30 Mo 07:37]
 :END:
 
-** Irgendwas                                                        :schule:
-:PROPERTIES:
-:CAPTURED: [2025-11-23 So 13:43]
-:END:
-[[file:~/Documents/notes/20250913T110827--b-klasse-2022-26-mattsee__4b_ms.org::YouCat online]]
-
-** Autoservice                                                      :privat:
-:PROPERTIES:
-:CAPTURED: [2025-11-23 So 13:46]
-:END:
-[[file:~/Documents/notes/20250913T110827--b-klasse-2022-26-mattsee__4b_ms.org::*Stundenplanung][Stundenplanung]]
-
-
-* Unprocessed
-:PROPERTIES:
-:CATEGORY: unprocessed
+** DONE Eine Deadline
+CLOSED: [2026-11-30 Mo 07:37] DEADLINE: <2026-11-27 Fr 22:00>
+:LOGBOOK:
+- State "DONE"       from "TODO"       [2026-11-30 Mo 07:37]
 :END:
 
-** Etwas Neues
+
+
+* Schule
 :PROPERTIES:
-:CAPTURED: [2025-11-23 So 13:48]
-:CUSTOM_ID: h:20251123T134847
+:CATEGORY: schule
 :END:
-[[file:~/Documents/notes/20250913T110554--c-klasse-2024-28-mattsee__2c_ms.org::*Stundenplanung][Stundenplanung]]
 
-** Test
+** TODO Leona Britvic                                                   :1b:
+<2026-12-07 Mo 15:50-15:58>
 :PROPERTIES:
-:CAPTURED: [2025-11-23 So 18:06]
-:CUSTOM_ID: h:20251123T180645
+:CAPTURED: [2026-12-06 So 16:12]
+:CUSTOM_ID: h:20261206T161202
 :END:
-[[file:~/.emacs.d/emacs-config.org::*=org-capture= configuration][=org-capture= configuration]]
 
-** Irreal Embark
+** TODO Nico Angermayr                                                   :2b:
+<2026-12-07 Mo 16:06-16:14>
 :PROPERTIES:
-:CAPTURED: [2026-07-28 Di 14:14]
-:CUSTOM_ID: h:20260728T141424
+:CAPTURED: [2026-12-06 So 16:13]
+:CUSTOM_ID: h:20261206T161313
 :END:
-[[elfeed:planet.emacslife.com#https://irreal.org/blog/?p=13973][Irreal: Embark For CIDER & Projectile]]
+
+** TODO Elias Friedl                                                     :2a:
+<2026-12-07 Mo 16:30-16:38>
+:PROPERTIES:
+:CAPTURED: [2026-12-06 So 16:14]
+:CUSTOM_ID: h:20261206T161405
+:END:
+
+* Privat
+:PROPERTIES:
+:CATEGORY: privat
+:END:
+
+** Sport (mit Kindern) 09:00-10:30
+<%%(memq (calendar-day-of-week date) '(6))>
+:PROPERTIES:
+:LAST_REPEAT: [2026-09-14 Mo 13:53]
+:END:
+:LOGBOOK:
+- State "DONE"       from              [2026-09-14 Mo 13:53]
+- State "DONE"       from              [2026-09-07 Mo 22:55]
+- State "DONE"       from              [2026-09-02 Mi 14:21]
+- State "DONE"       from              [2026-08-25 Di 16:56]
+- State "DONE"       from              [2026-08-23 So 20:55]
+- State "DONE"       from              [2026-08-20 Do 11:32]
+- State "DONE"       from              [2026-08-07 Fr 10:11]
+- State "DONE"       from              [2026-08-04 Di 20:46]
+- State "DONE"       from              [2026-08-03 Mo 12:26]
+- State "DONE"       from              [2026-08-02 So 23:21]
+- State "DONE"       from              [2026-07-27 Mo 15:41]
+- State "DONE"       from              [2026-07-26 So 01:24]
+- State "DONE"       from              [2026-07-24 Fr 14:53]
+:END:
+
+** Sport (alleine) 14:30-16:00
+<%%(memq (calendar-day-of-week date) '(6))>
+    
+** Bibel lesen (Podcast) 16:30-17:00
+SCHEDULED: <2026-12-06 So .+1d>
+:PROPERTIES:
+:LAST_REPEAT: [2026-11-15 So 16:01]
+:END:
+:LOGBOOK:
+- State "DONE"       from              [2026-11-15 So 16:01]
+- State "DONE"       from              [2026-11-12 Do 10:43]
+- State "DONE"       from              [2026-11-11 Mi 07:39]
+- State "DONE"       from              [2026-11-10 Di 08:18]
+- State "DONE"       from              [2026-11-05 Do 07:30]
+- State "DONE"       from              [2026-11-03 Di 07:34]
+- State "DONE"       from              [2026-10-31 Sa 15:35]
+- State "DONE"       from              [2026-10-26 Mo 11:38]
+- State "DONE"       from              [2026-10-23 Fr 09:23]
+- State "DONE"       from              [2026-10-21 Mi 08:31]
+- State "DONE"       from              [2026-10-19 Mo 07:38]
+- State "DONE"       from              [2026-10-16 Fr 09:43]
+- State "DONE"       from              [2026-10-14 Mi 07:22]
+- State "DONE"       from              [2026-10-12 Mo 07:31]
+- State "DONE"       from              [2026-10-09 Fr 10:32]
+- State "DONE"       from              [2026-10-07 Mi 07:44]
+- State "DONE"       from              [2026-10-05 Mo 07:41]
+- State "DONE"       from              [2026-10-02 Fr 09:24]
+- State "DONE"       from              [2026-09-30 Mi 08:24]
+- State "DONE"       from              [2026-09-27 So 17:09]
+- State "DONE"       from              [2026-09-25 Fr 09:12]
+- State "DONE"       from              [2026-09-22 Di 08:18]
+- State "DONE"       from              [2026-09-20 So 20:01]
+- State "DONE"       from              [2026-09-16 Mi 07:39]
+- State "DONE"       from              [2026-09-14 Mo 13:53]
+- State "DONE"       from              [2026-09-07 Mo 22:55]
+- State "DONE"       from              [2026-09-02 Mi 14:21]
+- State "DONE"       from              [2026-08-25 Di 16:57]
+- State "DONE"       from              [2026-08-23 So 20:55]
+- State "DONE"       from              [2026-08-20 Do 11:32]
+- State "DONE"       from              [2026-08-07 Fr 10:11]
+- State "DONE"       from              [2026-08-04 Di 20:45]
+- State "DONE"       from              [2026-08-02 So 23:21]
+- State "DONE"       from              [2026-07-26 So 01:24]
+:END:
+
+** Beten / Lesen 20:00-21:00
+SCHEDULED: <2026-12-06 So .+1d>
+:PROPERTIES:
+:LAST_REPEAT: [2026-11-15 So 16:01]
+:END:
+:LOGBOOK:
+- State "DONE"       from              [2026-11-15 So 16:01]
+- State "DONE"       from              [2026-11-12 Do 10:43]
+- State "DONE"       from              [2026-11-11 Mi 07:40]
+- State "DONE"       from              [2026-11-10 Di 08:18]
+- State "DONE"       from              [2026-11-05 Do 07:31]
+- State "DONE"       from              [2026-11-03 Di 07:34]
+- State "DONE"       from              [2026-10-31 Sa 15:35]
+- State "DONE"       from              [2026-10-26 Mo 11:38]
+- State "DONE"       from              [2026-10-23 Fr 09:23]
+- State "DONE"       from              [2026-10-21 Mi 08:31]
+- State "DONE"       from              [2026-10-19 Mo 07:38]
+- State "DONE"       from              [2026-10-16 Fr 09:43]
+- State "DONE"       from              [2026-10-14 Mi 07:22]
+- State "DONE"       from              [2026-10-12 Mo 07:31]
+- State "DONE"       from              [2026-10-09 Fr 10:32]
+- State "DONE"       from              [2026-10-07 Mi 07:44]
+- State "DONE"       from              [2026-10-05 Mo 07:41]
+- State "DONE"       from              [2026-10-02 Fr 09:24]
+- State "DONE"       from              [2026-09-30 Mi 08:24]
+- State "DONE"       from              [2026-09-27 So 17:10]
+- State "DONE"       from              [2026-09-25 Fr 09:12]
+- State "DONE"       from              [2026-09-22 Di 08:18]
+- State "DONE"       from              [2026-09-20 So 20:01]
+- State "DONE"       from              [2026-09-16 Mi 07:39]
+- State "DONE"       from              [2026-09-14 Mo 13:54]
+- State "DONE"       from              [2026-09-07 Mo 22:55]
+- State "DONE"       from              [2026-09-02 Mi 14:22]
+- State "DONE"       from              [2026-08-25 Di 16:57]
+- State "DONE"       from              [2026-08-23 So 20:55]
+- State "DONE"       from              [2026-08-20 Do 11:32]
+- State "DONE"       from              [2026-08-07 Fr 10:11]
+- State "DONE"       from              [2026-08-04 Di 20:45]
+- State "DONE"       from              [2026-08-02 So 23:21]
+- State "DONE"       from              [2026-07-26 So 01:24]
+:END:
+
+** DONE Testeintrag
+CLOSED: [2026-11-30 Mo 07:36] SCHEDULED: <2026-11-26 Do 20:00>
+:LOGBOOK:
+- State "DONE"       from              [2026-11-30 Mo 07:36]
+:END:
 
 
 
-* Mail Workflow
-
-** Follow Up
-
-** Read Later
