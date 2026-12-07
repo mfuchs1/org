@@ -3,13 +3,7 @@
 #+EMAIL: matthiasfuchs01@gmail.com
 #+DATE: [2025-07-24 Do 13:29]
 #+filetags: :Project:
-#+LANGUAGE: de
-#+BIBLIOGRAPHY: ~/Documents/references/Literatur.bib
 #+SETUPFILE: ~/Documents/config/latex_setup.org
-#+ATTR_LATEX: :environment tabularx :placement [h] :center t :width linewidth
-#+OPTIONS: toc:nil
-#+STARTUP: fnadjust
-#+STARTUP: showall
 #+export_file_name: ~/Documents/exports/Tasks.html
 
 * Inbox
@@ -20,16 +14,6 @@
 :END:
 So gut wie täglich einen Eintrag schreiben, ist ja auch ein =journal=. Idee: ich notiere mir jeden Tag meine Gedanken zu den täglichen Bibelstellen; plus Erlebnisse aus Familie, Schule, ...
 
-** TODO Learn =howm.el=
-:PROPERTIES:
-:CAPTURED: [2025-05-07 Mi 11:11]
-:CUSTOM_ID: h:20250507T111134
-:END:
-:LOGBOOK:
-- State "STUDY"      from              [2025-05-07 Mi 11:12]
-:END:
-[[file:~/Downloads/Howm_tutorial_eng.pdf]]
-
 ** TODO [#A] [[https://www.sokrates-web.at/TA_SBG/login][TA]] eintragen                                :schule:
 :PROPERTIES:
 :CAPTURED: [2024-11-21 Do 09:42]
@@ -39,33 +23,10 @@ So gut wie täglich einen Eintrag schreiben, ist ja auch ein =journal=. Idee: ic
 
 Lernstoff  und gehaltene Stunden eintragen.
 
-** DONE [#A] Winterreifen montieren                                 :privat:
-CLOSED: [2026-11-10 Di 08:19] DEADLINE: <2026-11-08 So 20:00>
-:PROPERTIES:
-:CAPTURED: [2026-11-03 Di 07:37]
-:CUSTOM_ID: h:20261103T073731
-:END:
-:LOGBOOK:
-- State "DONE"       from "TODO"       [2026-11-10 Di 08:19]
-:END:
-
-** DONE Scheduled
-CLOSED: [2026-11-30 Mo 07:37] SCHEDULED: <2026-11-27 Fr 23:00>
-:LOGBOOK:
-- State "DONE"       from              [2026-11-30 Mo 07:37]
-:END:
-
-** DONE Eine Deadline
-CLOSED: [2026-11-30 Mo 07:37] DEADLINE: <2026-11-27 Fr 22:00>
-:LOGBOOK:
-- State "DONE"       from "TODO"       [2026-11-30 Mo 07:37]
-:END:
-
-
 
 * Schule
 :PROPERTIES:
-:CATEGORY: schule
+:CATEGORY: tasks
 :END:
 
 ** TODO Leona Britvic                                                   :1b:
@@ -73,13 +34,15 @@ CLOSED: [2026-11-30 Mo 07:37] DEADLINE: <2026-11-27 Fr 22:00>
 :PROPERTIES:
 :CAPTURED: [2026-12-06 So 16:12]
 :CUSTOM_ID: h:20261206T161202
+:CATEGORY: consult
 :END:
 
-** TODO Nico Angermayr                                                   :2b:
+** TODO Nico Angermayr                                                  :2b:
 <2026-12-07 Mo 16:06-16:14>
 :PROPERTIES:
 :CAPTURED: [2026-12-06 So 16:13]
 :CUSTOM_ID: h:20261206T161313
+:CATEGORY: consult
 :END:
 
 ** TODO Elias Friedl                                                     :2a:
@@ -87,6 +50,7 @@ CLOSED: [2026-11-30 Mo 07:37] DEADLINE: <2026-11-27 Fr 22:00>
 :PROPERTIES:
 :CAPTURED: [2026-12-06 So 16:14]
 :CUSTOM_ID: h:20261206T161405
+:CATEGORY: consult
 :END:
 
 * Privat
@@ -119,11 +83,12 @@ CLOSED: [2026-11-30 Mo 07:37] DEADLINE: <2026-11-27 Fr 22:00>
 <%%(memq (calendar-day-of-week date) '(6))>
     
 ** Bibel lesen (Podcast) 16:30-17:00
-SCHEDULED: <2026-12-06 So .+1d>
+SCHEDULED: <2026-12-07 Mo .+1d>
 :PROPERTIES:
-:LAST_REPEAT: [2026-11-15 So 16:01]
+:LAST_REPEAT: [2026-12-06 So 20:37]
 :END:
 :LOGBOOK:
+- State "DONE"       from              [2026-12-06 So 20:37]
 - State "DONE"       from              [2026-11-15 So 16:01]
 - State "DONE"       from              [2026-11-12 Do 10:43]
 - State "DONE"       from              [2026-11-11 Mi 07:39]
@@ -161,11 +126,12 @@ SCHEDULED: <2026-12-06 So .+1d>
 :END:
 
 ** Beten / Lesen 20:00-21:00
-SCHEDULED: <2026-12-06 So .+1d>
+SCHEDULED: <2026-12-07 Mo .+1d>
 :PROPERTIES:
-:LAST_REPEAT: [2026-11-15 So 16:01]
+:LAST_REPEAT: [2026-12-06 So 23:38]
 :END:
 :LOGBOOK:
+- State "DONE"       from              [2026-12-06 So 23:38]
 - State "DONE"       from              [2026-11-15 So 16:01]
 - State "DONE"       from              [2026-11-12 Do 10:43]
 - State "DONE"       from              [2026-11-11 Mi 07:40]
@@ -202,11 +168,142 @@ SCHEDULED: <2026-12-06 So .+1d>
 - State "DONE"       from              [2026-07-26 So 01:24]
 :END:
 
-** DONE Testeintrag
-CLOSED: [2026-11-30 Mo 07:36] SCHEDULED: <2026-11-26 Do 20:00>
-:LOGBOOK:
-- State "DONE"       from              [2026-11-30 Mo 07:36]
+* Pausenaufsicht
+:PROPERTIES:
+:CATEGORY: break
 :END:
+
+Worauf ist zu achten? 
+
+** Montag
+
+*** Jause 09:30-09:45
+<%%(org-class 2026 9 14 2027 7 5 1 45)>
+
+** Donnerstag
+
+*** EG 09:30-09:45
+<%%(org-class 2026 9 17 2027 7 8 4 44)>
+
+** Freitag
+
+*** OG 11:30-11:40
+<%%(org-class 2026 9 18 2027 7 9 5 44)>
+
+* Stundenplan                                                  
+:PROPERTIES:
+:CATEGORY: lesson
+:END:
+
+** Montag
+Hier der neue Stundenplan in Mattsee:
+
+*** 1b 07:45-08:35                                                     :1b:
+<%%(org-class 2026 9 14 2027 7 5 1 49)>
+[[denote:20260820T225431][B Klasse 2026-30 Mattsee]]
+
+*** 2a 08:40-09:30                                                     :2a:
+<%%(org-class 2026 9 14 2027 7 5 1 49)>
+[[denote:20260820T225753][A Klasse 2025-29 Mattsee]]
+
+*** 1c 09:45-10:35                                                     :1c:
+<%%(org-class 2026 9 14 2027 7 5 1 49)>
+[[denote:20260820T225651][C Klasse 2026-30 Mattsee]]
+
+*** 4a 10:40-11:30                                                     :4a:
+<%%(org-class 2026 9 14 2027 7 5 1 49)>
+[[denote:20260820T230027][A Klasse 2023-27 Mattsee]]
+
+*** 3b 11:40-12:30                                                     :3b:
+<%%(org-class 2026 9 14 2027 7 5 1 49)>
+[[denote:20260820T225912][B Klasse 2024-28 Mattsee]]
+
+*** 3c 12:35-13:25                                                     :3c:
+<%%(org-class 2026 9 14 2027 7 5 1 49)>
+[[denote:20250913T110554][C Klasse 2024-28 Mattsee]]
+
+** Dienstag
+
+*** 1b 08:40-09:30                                                     :1b:
+<%%(org-class 2026 9 15 2027 7 6 2 50)>
+[[denote:20260820T225431][B Klasse 2026-30 Mattsee]]
+
+*** 4b 09:45-10:35                                                     :4b:
+<%%(org-class 2026 9 15 2027 7 6 2 50)>
+[[denote:20260820T230122][B Klasse 2023-27 Mattsee]]
+
+*** 2c 10:40-11:30                                                     :2c:
+<%%(org-class 2026 9 15 2027 7 6 2 50)>
+[[denote:20250913T110721][C Klasse 2025-29 Mattsee]]
+
+*** 2b 11:40-12:30                                                     :2b:
+<%%(org-class 2026 9 15 2027 7 6 2 50)>
+[[denote:20250913T110647][B Klasse 2025-29 Mattsee]]
+
+
+** Mittwoch 
+
+*** 3c 07:45-08:35                                                     :3c:
+<%%(org-class 2026 9 16 2027 7 7 3 44)>
+[[denote:20250913T110554][C Klasse 2024-28 Mattsee]]
+
+*** 1a 08:40-09:30                                                     :1a:
+<%%(org-class 2026 9 16 2027 7 7 3 44)>
+[[denote:20260820T225259][A Klasse 2026-30 Mattsee]]
+
+*** Sprechstunde 09:45-10:35                                          
+:PROPERTIES:
+:CATEGORY: consult
+:END:
+<%%(org-class 2026 9 16 2027 7 7 3 44)>
+
+*** 4a 11:40-12:30                                                     :4a:
+<%%(org-class 2026 9 16 2027 7 7 3 48)>
+[[denote:20260820T230027][A Klasse 2023-27 Mattsee]]
+
+*** 3a 12:35-13:25                                                     :3a:
+<%%(org-class 2026 9 16 2027 7 7 3 44)>
+[[denote:20250913T110759][A Klasse 2024-28 Mattsee]]
+
+
+** Donnerstag
+
+*** 4b 07:45-08:35                                                     :4b:
+<%%(org-class 2026 9 17 2027 7 8 4 44)>
+[[denote:20260820T230122][B Klasse 2023-27 Mattsee]]
+
+*** 2b 08:40-09:30                                                     :2b:
+<%%(org-class 2026 9 17 2027 7 8 4 44)>
+[[denote:20250913T110647][B Klasse 2025-29 Mattsee]]
+
+*** 3b 09:45-10:35                                                     :3b:
+<%%(org-class 2026 9 17 2027 7 8 4 44)>
+[[denote:20260820T225912][B Klasse 2024-28 Mattsee]]
+
+*** 1c 11:40-12:30                                                     :1c:
+<%%(org-class 2026 9 17 2027 7 8 4 44)>
+[[denote:20260820T225651][C Klasse 2026-30 Mattsee]]
+
+*** 3a 12:35-13:25                                                     :3a:
+<%%(org-class 2026 9 17 2027 7 8 4 44)>
+[[denote:20250913T110759][A Klasse 2024-28 Mattsee]]
+
+*** 2a 14:10-15:00                                                     :2a:
+<%%(org-class 2026 9 17 2027 7 8 4 44)>
+[[denote:20260820T225753][A Klasse 2025-29 Mattsee]]
+
+*** 2c 15:05-15:55                                                     :2c:
+<%%(org-class 2026 9 17 2027 7 8 4 44)>
+[[denote:20250913T110721][C Klasse 2025-29 Mattsee]]
+
+
+** Freitag
+
+*** 1a 11:40-12:30                                                     :1a:
+<%%(org-class 2026 9 18 2027 7 9 5 50)>
+[[denote:20260820T225259][A Klasse 2026-30 Mattsee]]
+
+
 
 
 

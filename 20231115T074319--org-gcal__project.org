@@ -964,4 +964,15 @@ y:entry-id: ncgtmml3h28mpcqi6na8plae7k/matthiasfuchs01@gmail.com
 <2026-12-07 Mo 14:00-19:00>
 :END:
 
+* Testeintrag
+:PROPERTIES:
+:calendar-id: matthiasfuchs01@gmail.com
+:org-gcal-managed: org
+:ETag:     "3593173922204062"
+:entry-id: ok9pquq5s2hoig598bckvjo2pk/matthiasfuchs01@gmail.com
+:END:
+:org-gcal:
+<2026-12-06 So 22:00-23:00>
+:END:
+
 
