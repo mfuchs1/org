@@ -29,7 +29,11 @@ Lernstoff  und gehaltene Stunden eintragen.
 :CATEGORY: tasks
 :END:
 
-** TODO Leona Britvic                                                   :1b:
+** DONE Leona Britvic                                                   :1b:
+CLOSED: [2026-12-07 Mo 15:55]
+:LOGBOOK:
+- State "DONE"       from "TODO"       [2026-12-07 Mo 15:55]
+:END:
 <2026-12-07 Mo 15:50-15:58>
 :PROPERTIES:
 :CAPTURED: [2026-12-06 So 16:12]
@@ -37,7 +41,11 @@ Lernstoff  und gehaltene Stunden eintragen.
 :CATEGORY: consult
 :END:
 
-** TODO Nico Angermayr                                                  :2b:
+** DONE Nico Angermayr                                                  :2b:
+CLOSED: [2026-12-07 Mo 16:02]
+:LOGBOOK:
+- State "DONE"       from "TODO"       [2026-12-07 Mo 16:02]
+:END:
 <2026-12-07 Mo 16:06-16:14>
 :PROPERTIES:
 :CAPTURED: [2026-12-06 So 16:13]
