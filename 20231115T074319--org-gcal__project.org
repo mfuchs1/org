@@ -975,4 +975,48 @@ y:entry-id: ncgtmml3h28mpcqi6na8plae7k/matthiasfuchs01@gmail.com
 <2026-12-06 So 22:00-23:00>
 :END:
 
+* Supplierstunde 4a BSP_K
+:PROPERTIES:
+:calendar-id: matthiasfuchs01@gmail.com
+:org-gcal-managed: org
+:ETag:     "3593768146369598"
+:entry-id: jki4v47gvrsi5qi4mh15sgaps4/matthiasfuchs01@gmail.com
+:END:
+:org-gcal:
+<2026-12-17 Do 08:40-09:30>
+:END:
+
+* Supplierstunde 1b VÜ PSL
+:PROPERTIES:
+:calendar-id: matthiasfuchs01@gmail.com
+:org-gcal-managed: org
+:ETag:     "3593768287763038"
+:entry-id: 5f8ndo70u7si7lcsphm44geqe8/matthiasfuchs01@gmail.com
+:END:
+:org-gcal:
+<2026-12-15 Di 12:35-13:25>
+:END:
+
+* Supplierstunde 1b BSP_M
+:PROPERTIES:
+:calendar-id: matthiasfuchs01@gmail.com
+:org-gcal-managed: org
+:ETag:     "3593768441256734"
+:entry-id: fjrqisp4dc6mo8bba5otq46nsg/matthiasfuchs01@gmail.com
+:END:
+:org-gcal:
+<2026-12-17 Do 10:40-11:30>
+:END:
+
+* Supplierstunde 4b_a/2 M
+:PROPERTIES:
+:calendar-id: matthiasfuchs01@gmail.com
+:org-gcal-managed: org
+:ETag:     "3593768635350590"
+:entry-id: bdpggoan1cgikt6uhq03bihefc/matthiasfuchs01@gmail.com
+:END:
+:org-gcal:
+<2026-12-11 Fr 10:40-11:30>
+:END:
+
 

@@ -53,7 +53,11 @@ CLOSED: [2026-12-07 Mo 16:02]
 :CATEGORY: consult
 :END:
 
-** TODO Elias Friedl                                                     :2a:
+** DONE Elias Friedl                                                    :2a:
+CLOSED: [2026-12-07 Mo 16:45]
+:LOGBOOK:
+- State "DONE"       from "TODO"       [2026-12-07 Mo 16:45]
+:END:
 <2026-12-07 Mo 16:30-16:38>
 :PROPERTIES:
 :CAPTURED: [2026-12-06 So 16:14]
@@ -91,7 +95,7 @@ CLOSED: [2026-12-07 Mo 16:02]
 <%%(memq (calendar-day-of-week date) '(6))>
     
 ** Bibel lesen (Podcast) 16:30-17:00
-SCHEDULED: <2026-12-07 Mo .+1d>
+SCHEDULED: <2026-12-10 Do .+1d>
 :PROPERTIES:
 :LAST_REPEAT: [2026-12-06 So 20:37]
 :END:
@@ -134,7 +138,7 @@ SCHEDULED: <2026-12-07 Mo .+1d>
 :END:
 
 ** Beten / Lesen 20:00-21:00
-SCHEDULED: <2026-12-07 Mo .+1d>
+SCHEDULED: <2026-12-10 Do .+1d>
 :PROPERTIES:
 :LAST_REPEAT: [2026-12-06 So 23:38]
 :END:
@@ -211,7 +215,7 @@ Hier der neue Stundenplan in Mattsee:
 [[denote:20260820T225431][B Klasse 2026-30 Mattsee]]
 
 *** 2a 08:40-09:30                                                     :2a:
-<%%(org-class 2026 9 14 2027 7 5 1 49)>
+<%%(org-class 2026 9 14 2027 7 5 1 51)>
 [[denote:20260820T225753][A Klasse 2025-29 Mattsee]]
 
 *** 1c 09:45-10:35                                                     :1c:
@@ -241,11 +245,11 @@ Hier der neue Stundenplan in Mattsee:
 [[denote:20260820T230122][B Klasse 2023-27 Mattsee]]
 
 *** 2c 10:40-11:30                                                     :2c:
-<%%(org-class 2026 9 15 2027 7 6 2 50)>
+<%%(org-class 2026 9 15 2027 7 6 2 51)>
 [[denote:20250913T110721][C Klasse 2025-29 Mattsee]]
 
 *** 2b 11:40-12:30                                                     :2b:
-<%%(org-class 2026 9 15 2027 7 6 2 50)>
+<%%(org-class 2026 9 15 2027 7 6 2 51)>
 [[denote:20250913T110647][B Klasse 2025-29 Mattsee]]
 
 
@@ -281,7 +285,7 @@ Hier der neue Stundenplan in Mattsee:
 [[denote:20260820T230122][B Klasse 2023-27 Mattsee]]
 
 *** 2b 08:40-09:30                                                     :2b:
-<%%(org-class 2026 9 17 2027 7 8 4 44)>
+<%%(org-class 2026 9 17 2027 7 8 4 51)>
 [[denote:20250913T110647][B Klasse 2025-29 Mattsee]]
 
 *** 3b 09:45-10:35                                                     :3b:
@@ -297,11 +301,11 @@ Hier der neue Stundenplan in Mattsee:
 [[denote:20250913T110759][A Klasse 2024-28 Mattsee]]
 
 *** 2a 14:10-15:00                                                     :2a:
-<%%(org-class 2026 9 17 2027 7 8 4 44)>
+<%%(org-class 2026 9 17 2027 7 8 4 51)>
 [[denote:20260820T225753][A Klasse 2025-29 Mattsee]]
 
 *** 2c 15:05-15:55                                                     :2c:
-<%%(org-class 2026 9 17 2027 7 8 4 44)>
+<%%(org-class 2026 9 17 2027 7 8 4 51)>
 [[denote:20250913T110721][C Klasse 2025-29 Mattsee]]
 
 
