@@ -95,7 +95,7 @@ CLOSED: [2026-12-07 Mo 16:45]
 <%%(memq (calendar-day-of-week date) '(6))>
     
 ** Bibel lesen (Podcast) 16:30-17:00
-SCHEDULED: <2026-12-10 Do .+1d>
+SCHEDULED: <2026-12-15 Di .+1d>
 :PROPERTIES:
 :LAST_REPEAT: [2026-12-06 So 20:37]
 :END:
@@ -138,7 +138,7 @@ SCHEDULED: <2026-12-10 Do .+1d>
 :END:
 
 ** Beten / Lesen 20:00-21:00
-SCHEDULED: <2026-12-10 Do .+1d>
+SCHEDULED: <2026-12-15 Di .+1d>
 :PROPERTIES:
 :LAST_REPEAT: [2026-12-06 So 23:38]
 :END:
@@ -215,7 +215,7 @@ Hier der neue Stundenplan in Mattsee:
 [[denote:20260820T225431][B Klasse 2026-30 Mattsee]]
 
 *** 2a 08:40-09:30                                                     :2a:
-<%%(org-class 2026 9 14 2027 7 5 1 51)>
+<%%(org-class 2026 9 14 2027 7 5 1)>
 [[denote:20260820T225753][A Klasse 2025-29 Mattsee]]
 
 *** 1c 09:45-10:35                                                     :1c:
@@ -301,7 +301,7 @@ Hier der neue Stundenplan in Mattsee:
 [[denote:20250913T110759][A Klasse 2024-28 Mattsee]]
 
 *** 2a 14:10-15:00                                                     :2a:
-<%%(org-class 2026 9 17 2027 7 8 4 51)>
+<%%(org-class 2026 9 17 2027 7 8 4)>
 [[denote:20260820T225753][A Klasse 2025-29 Mattsee]]
 
 *** 2c 15:05-15:55                                                     :2c:
