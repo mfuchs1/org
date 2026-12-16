@@ -1073,11 +1073,19 @@ My Future Mappe S.16-17 bzw. S. 19-21 (3 Interessensinterviews mit Mitschülern 
 :PROPERTIES:
 :calendar-id: matthiasfuchs01@gmail.com
 :org-gcal-managed: org
-:ETag:     "3594469311017758"
+:ETag:     "3594821846309438"
 :entry-id: q29f0eh96mkggkhii07emea10o/matthiasfuchs01@gmail.com
 :END:
 :org-gcal:
 <2026-12-16 Mi 10:40-11:30>
+
+16.12.2026 (4. Stunde, Gruppenraum 2 -> Raum neben dem Textilen Werkraum) 
+
+    Weiterarbeiten lassen an den Mischungsaufgaben von Montag (AB) und dem Arbeitsblatt „Alltagsaufgaben – Teilungsaufgaben“ vom Dienstag. 
+
+    Außerdem auf dem Arbeitsblatt „Gleichungen“ (haben die Schüler*innen bereits) die Aufgaben 3, 4 sowie 9-16 bearbeiten lassen.  
+
+    Anschließend gemeinsam kontrollieren oder die Schüler*innen selbstständig die Lösungen vergleichen lassen. 
 :END:
 
 

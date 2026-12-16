@@ -95,7 +95,7 @@ CLOSED: [2026-12-07 Mo 16:45]
 <%%(memq (calendar-day-of-week date) '(6))>
     
 ** Bibel lesen (Podcast) 16:30-17:00
-SCHEDULED: <2026-12-15 Di .+1d>
+SCHEDULED: <2026-12-16 Mi .+1d>
 :PROPERTIES:
 :LAST_REPEAT: [2026-12-06 So 20:37]
 :END:
@@ -138,7 +138,7 @@ SCHEDULED: <2026-12-15 Di .+1d>
 :END:
 
 ** Beten / Lesen 20:00-21:00
-SCHEDULED: <2026-12-15 Di .+1d>
+SCHEDULED: <2026-12-16 Mi .+1d>
 :PROPERTIES:
 :LAST_REPEAT: [2026-12-06 So 23:38]
 :END:
