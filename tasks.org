@@ -95,11 +95,12 @@ CLOSED: [2026-12-07 Mo 16:45]
 <%%(memq (calendar-day-of-week date) '(6))>
     
 ** Bibel lesen (Podcast) 16:30-17:00
-SCHEDULED: <2026-12-16 Mi .+1d>
+SCHEDULED: <2026-12-18 Fr .+1d>
 :PROPERTIES:
-:LAST_REPEAT: [2026-12-06 So 20:37]
+:LAST_REPEAT: [2026-12-17 Do 22:55]
 :END:
 :LOGBOOK:
+- State "DONE"       from              [2026-12-17 Do 22:55]
 - State "DONE"       from              [2026-12-06 So 20:37]
 - State "DONE"       from              [2026-11-15 So 16:01]
 - State "DONE"       from              [2026-11-12 Do 10:43]
@@ -138,7 +139,7 @@ SCHEDULED: <2026-12-16 Mi .+1d>
 :END:
 
 ** Beten / Lesen 20:00-21:00
-SCHEDULED: <2026-12-16 Mi .+1d>
+SCHEDULED: <2026-12-18 Fr .+1d>
 :PROPERTIES:
 :LAST_REPEAT: [2026-12-06 So 23:38]
 :END:
