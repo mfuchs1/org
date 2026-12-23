@@ -4,42 +4,9 @@
 #+identifier: 20231115T074319
 #+CATEGORY: org-gcal
 
-* Leopold Karate
-:PROPERTIES:
-:ETag:     "3592759586676350"
-:calendar-id: matthiasfuchs01@gmail.com
-:entry-id: 1r350trtg24gkilcajl9teap20_20261113T153000Z/matthiasfuchs01@gmail.com
-:org-gcal-managed: gcal
-:END:
-:org-gcal:
-<2026-11-13 Fr 16:30-17:30>
-:END:
-
-* Leopold Karate
-:PROPERTIES:
-:ETag:     "3592759586676350"
-:calendar-id: matthiasfuchs01@gmail.com
-:entry-id: 1r350trtg24gkilcajl9teap20_20261120T153000Z/matthiasfuchs01@gmail.com
-:org-gcal-managed: gcal
-:END:
-:org-gcal:
-<2026-11-20 Fr 16:30-17:30>
-:END:
-
 * Gabriel abholen
 :PROPERTIES:
-:ETag:     "3593329625056478"
-:calendar-id: matthiasfuchs01@gmail.com
-:entry-id: 0omfmd5o3f84jklbq4qp1c6o9g_20261117T170000Z/matthiasfuchs01@gmail.com
-:org-gcal-managed: gcal
-:END:
-:org-gcal:
-<2026-11-17 Di 18:00-18:45>
-:END:
-
-* Gabriel abholen
-:PROPERTIES:
-:ETag:     "3593329625056478"
+:ETag:     "3595847652085566"
 :calendar-id: matthiasfuchs01@gmail.com
 :entry-id: 0omfmd5o3f84jklbq4qp1c6o9g_20261124T170000Z/matthiasfuchs01@gmail.com
 :org-gcal-managed: gcal
@@ -50,7 +17,7 @@
 
 * Gabriel abholen
 :PROPERTIES:
-:ETag:     "3593329625056478"
+:ETag:     "3595847652085566"
 :calendar-id: matthiasfuchs01@gmail.com
 :entry-id: 0omfmd5o3f84jklbq4qp1c6o9g_20261201T170000Z/matthiasfuchs01@gmail.com
 :org-gcal-managed: gcal
@@ -61,7 +28,7 @@
 
 * Leopold Karate
 :PROPERTIES:
-:ETag:     "3592759586676350"
+:ETag:     "3594357777172958"
 :calendar-id: matthiasfuchs01@gmail.com
 :entry-id: 1r350trtg24gkilcajl9teap20_20261127T153000Z/matthiasfuchs01@gmail.com
 :org-gcal-managed: gcal
@@ -72,7 +39,7 @@
 
 * Leopold Karate
 :PROPERTIES:
-:ETag:     "3592759586676350"
+:ETag:     "3594357777172958"
 :calendar-id: matthiasfuchs01@gmail.com
 :entry-id: 1r350trtg24gkilcajl9teap20_20261204T153000Z/matthiasfuchs01@gmail.com
 :org-gcal-managed: gcal
@@ -83,7 +50,7 @@
 
 * Leopold Karate
 :PROPERTIES:
-:ETag:     "3592759586676350"
+:ETag:     "3594357777172958"
 :calendar-id: matthiasfuchs01@gmail.com
 :entry-id: 1r350trtg24gkilcajl9teap20_20261211T153000Z/matthiasfuchs01@gmail.com
 :org-gcal-managed: gcal
@@ -94,7 +61,7 @@
 
 * Leopold Karate
 :PROPERTIES:
-:ETag:     "3592759586676350"
+:ETag:     "3594357777172958"
 :calendar-id: matthiasfuchs01@gmail.com
 :entry-id: 1r350trtg24gkilcajl9teap20_20261218T153000Z/matthiasfuchs01@gmail.com
 :org-gcal-managed: gcal
@@ -105,7 +72,7 @@
 
 * Gabriel abholen
 :PROPERTIES:
-:ETag:     "3593329625056478"
+:ETag:     "3595847652085566"
 :calendar-id: matthiasfuchs01@gmail.com
 :entry-id: 0omfmd5o3f84jklbq4qp1c6o9g_20261215T170000Z/matthiasfuchs01@gmail.com
 :org-gcal-managed: gcal
@@ -116,29 +83,7 @@
 
 * Gabriel in Schule bringen
 :PROPERTIES:
-:ETag:     "3591394050599838"
-:calendar-id: matthiasfuchs01@gmail.com
-:entry-id: 12dj0fig66qo84pgsehn38nr5k_20261113T060000Z/matthiasfuchs01@gmail.com
-:org-gcal-managed: gcal
-:END:
-:org-gcal:
-<2026-11-13 Fr 07:00-07:30>
-:END:
-
-* Gabriel in Schule bringen
-:PROPERTIES:
-:ETag:     "3591394050599838"
-:calendar-id: matthiasfuchs01@gmail.com
-:entry-id: 12dj0fig66qo84pgsehn38nr5k_20261120T060000Z/matthiasfuchs01@gmail.com
-:org-gcal-managed: gcal
-:END:
-:org-gcal:
-<2026-11-20 Fr 07:00-07:30>
-:END:
-
-* Gabriel in Schule bringen
-:PROPERTIES:
-:ETag:     "3591394050599838"
+:ETag:     "3594357755226238"
 :calendar-id: matthiasfuchs01@gmail.com
 :entry-id: 12dj0fig66qo84pgsehn38nr5k_20261127T060000Z/matthiasfuchs01@gmail.com
 :org-gcal-managed: gcal
@@ -149,7 +94,7 @@
 
 * Gabriel in Schule bringen
 :PROPERTIES:
-:ETag:     "3591394050599838"
+:ETag:     "3594357755226238"
 :calendar-id: matthiasfuchs01@gmail.com
 :entry-id: 12dj0fig66qo84pgsehn38nr5k_20261204T060000Z/matthiasfuchs01@gmail.com
 :org-gcal-managed: gcal
@@ -160,7 +105,7 @@
 
 * Gabriel in Schule bringen
 :PROPERTIES:
-:ETag:     "3591394050599838"
+:ETag:     "3594357755226238"
 :calendar-id: matthiasfuchs01@gmail.com
 :entry-id: 12dj0fig66qo84pgsehn38nr5k_20261211T060000Z/matthiasfuchs01@gmail.com
 :org-gcal-managed: gcal
@@ -171,7 +116,7 @@
 
 * Gabriel in Schule bringen
 :PROPERTIES:
-:ETag:     "3591394050599838"
+:ETag:     "3594357755226238"
 :calendar-id: matthiasfuchs01@gmail.com
 :entry-id: 12dj0fig66qo84pgsehn38nr5k_20261218T060000Z/matthiasfuchs01@gmail.com
 :org-gcal-managed: gcal
@@ -182,29 +127,7 @@
 
 * Gabriel beim Heimweg abholen
 :PROPERTIES:
-:ETag:     "3592759586747614"
-:calendar-id: matthiasfuchs01@gmail.com
-:entry-id: 645h1rsjod2ctv09nvlj7vku6r_20261113T121500Z/matthiasfuchs01@gmail.com
-:org-gcal-managed: gcal
-:END:
-:org-gcal:
-<2026-11-13 Fr 13:15-13:45>
-:END:
-
-* Gabriel beim Heimweg abholen
-:PROPERTIES:
-:ETag:     "3592759586747614"
-:calendar-id: matthiasfuchs01@gmail.com
-:entry-id: 645h1rsjod2ctv09nvlj7vku6r_20261120T121500Z/matthiasfuchs01@gmail.com
-:org-gcal-managed: gcal
-:END:
-:org-gcal:
-<2026-11-20 Fr 13:15-13:45>
-:END:
-
-* Gabriel beim Heimweg abholen
-:PROPERTIES:
-:ETag:     "3592759586747614"
+:ETag:     "3594357769025950"
 :calendar-id: matthiasfuchs01@gmail.com
 :entry-id: 645h1rsjod2ctv09nvlj7vku6r_20261127T121500Z/matthiasfuchs01@gmail.com
 :org-gcal-managed: gcal
@@ -215,7 +138,7 @@
 
 * Gabriel beim Heimweg abholen
 :PROPERTIES:
-:ETag:     "3592759586747614"
+:ETag:     "3594357769025950"
 :calendar-id: matthiasfuchs01@gmail.com
 :entry-id: 645h1rsjod2ctv09nvlj7vku6r_20261204T121500Z/matthiasfuchs01@gmail.com
 :org-gcal-managed: gcal
@@ -226,7 +149,7 @@
 
 * Gabriel beim Heimweg abholen
 :PROPERTIES:
-:ETag:     "3592759586747614"
+:ETag:     "3594357769025950"
 :calendar-id: matthiasfuchs01@gmail.com
 :entry-id: 645h1rsjod2ctv09nvlj7vku6r_20261211T121500Z/matthiasfuchs01@gmail.com
 :org-gcal-managed: gcal
@@ -237,7 +160,7 @@
 
 * Gabriel beim Heimweg abholen
 :PROPERTIES:
-:ETag:     "3592759586747614"
+:ETag:     "3594357769025950"
 :calendar-id: matthiasfuchs01@gmail.com
 :entry-id: 645h1rsjod2ctv09nvlj7vku6r_20261218T121500Z/matthiasfuchs01@gmail.com
 :org-gcal-managed: gcal
@@ -246,70 +169,15 @@
 <2026-12-18 Fr 13:15-13:45>
 :END:
 
-* Gabriel abholen
-:PROPERTIES:
-:ETag:     "3593329625056478"
-:calendar-id: matthiasfuchs01@gmail.com
-:entry-id: 0omfmd5o3f84jklbq4qp1c6o9g_20261222T170000Z/matthiasfuchs01@gmail.com
-:org-gcal-managed: gcal
-:END:
-:org-gcal:
-<2026-12-22 Di 18:00-18:45>
-:END:
-
-* Gabriel in Schule bringen
-:PROPERTIES:
-:ETag:     "3591394050599838"
-:calendar-id: matthiasfuchs01@gmail.com
-:entry-id: 12dj0fig66qo84pgsehn38nr5k_20261225T060000Z/matthiasfuchs01@gmail.com
-:org-gcal-managed: gcal
-:END:
-:org-gcal:
-<2026-12-25 Fr 07:00-07:30>
-:END:
-
 * Spiritualität und Kontemplation: Marguerite Porete
 :PROPERTIES:
 :calendar-id: matthiasfuchs01@gmail.com
 :org-gcal-managed: org
-:ETag:     "3587916190272830"
+:ETag:     "3593959734600734"
 :entry-id: 64jerds490l6anu4ocshm0s2ck/matthiasfuchs01@gmail.com
 :END:
 :org-gcal:
 <2026-12-12 Sa 09:00-18:30>
-:END:
-
-* Bibliothek Bücher zurück bringen
-:PROPERTIES:
-:calendar-id: matthiasfuchs01@gmail.com
-:org-gcal-managed: org
-:ETag:     "3588758764436318"
-:entry-id: 8g0ak0vm74rk3e0i4p1ihgvdpc/matthiasfuchs01@gmail.com
-:END:
-:org-gcal:
-<2026-11-11 Mi 16:00-17:00>
-:END:
-
-* Beten und Bibel lesen
-:PROPERTIES:
-:calendar-id: matthiasfuchs01@gmail.com
-:org-gcal-managed: org
-:ETag:     "3589168028510398"
-:entry-id: b2702debnhn2ulkem99nk0gdmc/matthiasfuchs01@gmail.com
-:END:
-:org-gcal:
-<2026-11-13 Fr 20:00-21:00>
-:END:
-
-* Sport
-:PROPERTIES:
-:calendar-id: matthiasfuchs01@gmail.com
-:org-gcal-managed: org
-:ETag:     "3589215777910814"
-:entry-id: 1unj2fvig7pvpqk9h6obrrurrg/matthiasfuchs01@gmail.com
-:END:
-:org-gcal:
-<2026-11-14 Sa 10:00-11:00>
 :END:
 
 * Geburtstag P. François
@@ -326,29 +194,7 @@
 
 * Gabriel abholen
 :PROPERTIES:
-:ETag:     "3593329625056478"
-:calendar-id: matthiasfuchs01@gmail.com
-:entry-id: 0omfmd5o3f84jklbq4qp1c6o9g_20261229T170000Z/matthiasfuchs01@gmail.com
-:org-gcal-managed: gcal
-:END:
-:org-gcal:
-<2026-12-29 Di 18:00-18:45>
-:END:
-
-* Gabriel abholen
-:PROPERTIES:
-:ETag:     "3593329625056478"
-:calendar-id: matthiasfuchs01@gmail.com
-:entry-id: 0omfmd5o3f84jklbq4qp1c6o9g_20270105T170000Z/matthiasfuchs01@gmail.com
-:org-gcal-managed: gcal
-:END:
-:org-gcal:
-<2027-01-05 Di 18:00-18:45>
-:END:
-
-* Gabriel abholen
-:PROPERTIES:
-:ETag:     "3593329625056478"
+:ETag:     "3595847652085566"
 :calendar-id: matthiasfuchs01@gmail.com
 :entry-id: 0omfmd5o3f84jklbq4qp1c6o9g_20270112T170000Z/matthiasfuchs01@gmail.com
 :org-gcal-managed: gcal
@@ -359,29 +205,7 @@
 
 * Gabriel beim Heimweg abholen
 :PROPERTIES:
-:ETag:     "3592759586747614"
-:calendar-id: matthiasfuchs01@gmail.com
-:entry-id: 645h1rsjod2ctv09nvlj7vku6r_20261225T121500Z/matthiasfuchs01@gmail.com
-:org-gcal-managed: gcal
-:END:
-:org-gcal:
-<2026-12-25 Fr 13:15-13:45>
-:END:
-
-* Gabriel beim Heimweg abholen
-:PROPERTIES:
-:ETag:     "3592759586747614"
-:calendar-id: matthiasfuchs01@gmail.com
-:entry-id: 645h1rsjod2ctv09nvlj7vku6r_20270101T121500Z/matthiasfuchs01@gmail.com
-:org-gcal-managed: gcal
-:END:
-:org-gcal:
-<2027-01-01 Fr 13:15-13:45>
-:END:
-
-* Gabriel beim Heimweg abholen
-:PROPERTIES:
-:ETag:     "3592759586747614"
+:ETag:     "3594357769025950"
 :calendar-id: matthiasfuchs01@gmail.com
 :entry-id: 645h1rsjod2ctv09nvlj7vku6r_20270108T121500Z/matthiasfuchs01@gmail.com
 :org-gcal-managed: gcal
@@ -392,7 +216,7 @@
 
 * Gabriel beim Heimweg abholen
 :PROPERTIES:
-:ETag:     "3592759586747614"
+:ETag:     "3594357769025950"
 :calendar-id: matthiasfuchs01@gmail.com
 :entry-id: 645h1rsjod2ctv09nvlj7vku6r_20270115T121500Z/matthiasfuchs01@gmail.com
 :org-gcal-managed: gcal
@@ -403,18 +227,7 @@
 
 * Gabriel in Schule bringen
 :PROPERTIES:
-:ETag:     "3591394050599838"
-:calendar-id: matthiasfuchs01@gmail.com
-:entry-id: 12dj0fig66qo84pgsehn38nr5k_20270101T060000Z/matthiasfuchs01@gmail.com
-:org-gcal-managed: gcal
-:END:
-:org-gcal:
-<2027-01-01 Fr 07:00-07:30>
-:END:
-
-* Gabriel in Schule bringen
-:PROPERTIES:
-:ETag:     "3591394050599838"
+:ETag:     "3594357755226238"
 :calendar-id: matthiasfuchs01@gmail.com
 :entry-id: 12dj0fig66qo84pgsehn38nr5k_20270108T060000Z/matthiasfuchs01@gmail.com
 :org-gcal-managed: gcal
@@ -425,7 +238,7 @@
 
 * Gabriel in Schule bringen
 :PROPERTIES:
-:ETag:     "3591394050599838"
+:ETag:     "3594357755226238"
 :calendar-id: matthiasfuchs01@gmail.com
 :entry-id: 12dj0fig66qo84pgsehn38nr5k_20270115T060000Z/matthiasfuchs01@gmail.com
 :org-gcal-managed: gcal
@@ -436,29 +249,7 @@
 
 * Leopold Karate
 :PROPERTIES:
-:ETag:     "3592759586676350"
-:calendar-id: matthiasfuchs01@gmail.com
-:entry-id: 1r350trtg24gkilcajl9teap20_20261225T153000Z/matthiasfuchs01@gmail.com
-:org-gcal-managed: gcal
-:END:
-:org-gcal:
-<2026-12-25 Fr 16:30-17:30>
-:END:
-
-* Leopold Karate
-:PROPERTIES:
-:ETag:     "3592759586676350"
-:calendar-id: matthiasfuchs01@gmail.com
-:entry-id: 1r350trtg24gkilcajl9teap20_20270101T153000Z/matthiasfuchs01@gmail.com
-:org-gcal-managed: gcal
-:END:
-:org-gcal:
-<2027-01-01 Fr 16:30-17:30>
-:END:
-
-* Leopold Karate
-:PROPERTIES:
-:ETag:     "3592759586676350"
+:ETag:     "3594357777172958"
 :calendar-id: matthiasfuchs01@gmail.com
 :entry-id: 1r350trtg24gkilcajl9teap20_20270108T153000Z/matthiasfuchs01@gmail.com
 :org-gcal-managed: gcal
@@ -469,46 +260,13 @@
 
 * Leopold Karate
 :PROPERTIES:
-:ETag:     "3592759586676350"
+:ETag:     "3594357777172958"
 :calendar-id: matthiasfuchs01@gmail.com
 :entry-id: 1r350trtg24gkilcajl9teap20_20270115T153000Z/matthiasfuchs01@gmail.com
 :org-gcal-managed: gcal
 :END:
 :org-gcal:
 <2027-01-15 Fr 16:30-17:30>
-:END:
-
-* Zahnarzt
-:PROPERTIES:
-:ETag:     "3589216198706974"
-:calendar-id: matthiasfuchs01@gmail.com
-:entry-id: 64s34dr4chh68bb6ckrmcb9k60sm2b9oc9i3cb9ocko66or6c5ijgopj70/matthiasfuchs01@gmail.com
-:org-gcal-managed: gcal
-:END:
-:org-gcal:
-<2026-11-19 Do 10:00-11:00>
-:END:
-
-* Lesen und Beten
-:PROPERTIES:
-:calendar-id: matthiasfuchs01@gmail.com
-:org-gcal-managed: org
-:ETag:     "3589798179953662"
-:entry-id: c5dqn6ta5l5b2gj818birisk9o/matthiasfuchs01@gmail.com
-:END:
-:org-gcal:
-<2026-11-17 Di 21:00-22:00>
-:END:
-
-* Elternsprechtag Leopold 4a
-:PROPERTIES:
-:calendar-id: matthiasfuchs01@gmail.com
-:org-gcal-managed: org
-:ETag:     "3589798715482302"
-:entry-id: upsjpnlr6g9h5491bf7qg1mr6c/matthiasfuchs01@gmail.com
-:END:
-:org-gcal:
-<2026-11-17 Di 18:30-19:00>
 :END:
 
 * Adventkranzsegnung
@@ -551,7 +309,7 @@
 
 * Gabriel beim Heimweg abholen
 :PROPERTIES:
-:ETag:     "3592759586747614"
+:ETag:     "3594357769025950"
 :calendar-id: matthiasfuchs01@gmail.com
 :entry-id: 645h1rsjod2ctv09nvlj7vku6r_20270122T121500Z/matthiasfuchs01@gmail.com
 :org-gcal-managed: gcal
@@ -562,7 +320,7 @@
 
 * Gabriel in Schule bringen
 :PROPERTIES:
-:ETag:     "3591394050599838"
+:ETag:     "3594357755226238"
 :calendar-id: matthiasfuchs01@gmail.com
 :entry-id: 12dj0fig66qo84pgsehn38nr5k_20270122T060000Z/matthiasfuchs01@gmail.com
 :org-gcal-managed: gcal
@@ -636,7 +394,7 @@ y:entry-id: ncgtmml3h28mpcqi6na8plae7k/matthiasfuchs01@gmail.com
 
 * Gabriel in Schule bringen
 :PROPERTIES:
-:ETag:     "3591394050599838"
+:ETag:     "3594357755226238"
 :calendar-id: matthiasfuchs01@gmail.com
 :entry-id: 12dj0fig66qo84pgsehn38nr5k_20270129T060000Z/matthiasfuchs01@gmail.com
 :org-gcal-managed: gcal
@@ -647,7 +405,7 @@ y:entry-id: ncgtmml3h28mpcqi6na8plae7k/matthiasfuchs01@gmail.com
 
 * Leopold Karate
 :PROPERTIES:
-:ETag:     "3592759586676350"
+:ETag:     "3594357777172958"
 :calendar-id: matthiasfuchs01@gmail.com
 :entry-id: 1r350trtg24gkilcajl9teap20_20270122T153000Z/matthiasfuchs01@gmail.com
 :org-gcal-managed: gcal
@@ -658,7 +416,7 @@ y:entry-id: ncgtmml3h28mpcqi6na8plae7k/matthiasfuchs01@gmail.com
 
 * Leopold Klavier
 :PROPERTIES:
-:ETag:     "3592051068507294"
+:ETag:     "3594357746295038"
 :calendar-id: matthiasfuchs01@gmail.com
 :entry-id: 707lfra4eddich650jq200b7ja_20261203T140000Z/matthiasfuchs01@gmail.com
 :org-gcal-managed: gcal
@@ -669,7 +427,7 @@ y:entry-id: ncgtmml3h28mpcqi6na8plae7k/matthiasfuchs01@gmail.com
 
 * Leopold Klavier
 :PROPERTIES:
-:ETag:     "3592051068507294"
+:ETag:     "3594357746295038"
 :calendar-id: matthiasfuchs01@gmail.com
 :entry-id: 707lfra4eddich650jq200b7ja_20261210T140000Z/matthiasfuchs01@gmail.com
 :org-gcal-managed: gcal
@@ -680,7 +438,7 @@ y:entry-id: ncgtmml3h28mpcqi6na8plae7k/matthiasfuchs01@gmail.com
 
 * Leopold Klavier
 :PROPERTIES:
-:ETag:     "3592051068507294"
+:ETag:     "3594357746295038"
 :calendar-id: matthiasfuchs01@gmail.com
 :entry-id: 707lfra4eddich650jq200b7ja_20261217T140000Z/matthiasfuchs01@gmail.com
 :org-gcal-managed: gcal
@@ -691,29 +449,7 @@ y:entry-id: ncgtmml3h28mpcqi6na8plae7k/matthiasfuchs01@gmail.com
 
 * Leopold Klavier
 :PROPERTIES:
-:ETag:     "3592051068507294"
-:calendar-id: matthiasfuchs01@gmail.com
-:entry-id: 707lfra4eddich650jq200b7ja_20261224T140000Z/matthiasfuchs01@gmail.com
-:org-gcal-managed: gcal
-:END:
-:org-gcal:
-<2026-12-24 Do 15:00-15:45>
-:END:
-
-* Leopold Klavier
-:PROPERTIES:
-:ETag:     "3592051068507294"
-:calendar-id: matthiasfuchs01@gmail.com
-:entry-id: 707lfra4eddich650jq200b7ja_20261231T140000Z/matthiasfuchs01@gmail.com
-:org-gcal-managed: gcal
-:END:
-:org-gcal:
-<2026-12-31 Do 15:00-15:45>
-:END:
-
-* Leopold Klavier
-:PROPERTIES:
-:ETag:     "3592051068507294"
+:ETag:     "3594357746295038"
 :calendar-id: matthiasfuchs01@gmail.com
 :entry-id: 707lfra4eddich650jq200b7ja_20270107T140000Z/matthiasfuchs01@gmail.com
 :org-gcal-managed: gcal
@@ -724,7 +460,7 @@ y:entry-id: ncgtmml3h28mpcqi6na8plae7k/matthiasfuchs01@gmail.com
 
 * Leopold Klavier
 :PROPERTIES:
-:ETag:     "3592051068507294"
+:ETag:     "3594357746295038"
 :calendar-id: matthiasfuchs01@gmail.com
 :entry-id: 707lfra4eddich650jq200b7ja_20270114T140000Z/matthiasfuchs01@gmail.com
 :org-gcal-managed: gcal
@@ -735,7 +471,7 @@ y:entry-id: ncgtmml3h28mpcqi6na8plae7k/matthiasfuchs01@gmail.com
 
 * Leopold Klavier
 :PROPERTIES:
-:ETag:     "3592051068507294"
+:ETag:     "3594357746295038"
 :calendar-id: matthiasfuchs01@gmail.com
 :entry-id: 707lfra4eddich650jq200b7ja_20270121T140000Z/matthiasfuchs01@gmail.com
 :org-gcal-managed: gcal
@@ -746,7 +482,7 @@ y:entry-id: ncgtmml3h28mpcqi6na8plae7k/matthiasfuchs01@gmail.com
 
 * Leopold Klavier
 :PROPERTIES:
-:ETag:     "3592051068507294"
+:ETag:     "3594357746295038"
 :calendar-id: matthiasfuchs01@gmail.com
 :entry-id: 707lfra4eddich650jq200b7ja_20270128T140000Z/matthiasfuchs01@gmail.com
 :org-gcal-managed: gcal
@@ -759,15 +495,11 @@ y:entry-id: ncgtmml3h28mpcqi6na8plae7k/matthiasfuchs01@gmail.com
 :PROPERTIES:
 :calendar-id: matthiasfuchs01@gmail.com
 :org-gcal-managed: org
-:ETag:     "3592409142240862"
+:ETag:     "3593959734711806"
 :entry-id: 5jsdi6v4d3g4k17n0n2u0551ko/matthiasfuchs01@gmail.com
 :END:
 :org-gcal:
 <2026-12-11 Fr 11:40-12:30>
-
-BBO 3B, 5. Stunde in der 3B Klasse:
-My Future Mappe S.16-17 bzw. S. 19-21 (3 Interessensinterviews mit Mitschülern führen), wer das fertig hat, kann mit der Interessensgeschichte auf S. 22 beginnen.
-
 :END:
 
 * Elternsprechtag MS Mattsee
@@ -807,7 +539,7 @@ My Future Mappe S.16-17 bzw. S. 19-21 (3 Interessensinterviews mit Mitschülern 
 :PROPERTIES:
 :calendar-id: matthiasfuchs01@gmail.com
 :org-gcal-managed: org
-:ETag:     "3593768287763038"
+:ETag:     "3594647182438046"
 :entry-id: 5f8ndo70u7si7lcsphm44geqe8/matthiasfuchs01@gmail.com
 :END:
 :org-gcal:
@@ -825,22 +557,9 @@ My Future Mappe S.16-17 bzw. S. 19-21 (3 Interessensinterviews mit Mitschülern 
 <2026-12-17 Do 10:40-11:30>
 :END:
 
-* Supplierstunde 4b_a/2 M
-:PROPERTIES:
-:calendar-id: matthiasfuchs01@gmail.com
-:org-gcal-managed: org
-:ETag:     "3593768635350590"
-:entry-id: bdpggoan1cgikt6uhq03bihefc/matthiasfuchs01@gmail.com
-:END:
-:org-gcal:
-<2026-12-11 Fr 10:40-11:30>
-:END:
-
-
-
 * Leopold Karate
 :PROPERTIES:
-:ETag:     "3592759586676350"
+:ETag:     "3594357777172958"
 :calendar-id: matthiasfuchs01@gmail.com
 :entry-id: 1r350trtg24gkilcajl9teap20_20270129T153000Z/matthiasfuchs01@gmail.com
 :org-gcal-managed: gcal
@@ -851,7 +570,7 @@ My Future Mappe S.16-17 bzw. S. 19-21 (3 Interessensinterviews mit Mitschülern 
 
 * Leopold Karate
 :PROPERTIES:
-:ETag:     "3592759586676350"
+:ETag:     "3594357777172958"
 :calendar-id: matthiasfuchs01@gmail.com
 :entry-id: 1r350trtg24gkilcajl9teap20_20270205T153000Z/matthiasfuchs01@gmail.com
 :org-gcal-managed: gcal
@@ -862,7 +581,7 @@ My Future Mappe S.16-17 bzw. S. 19-21 (3 Interessensinterviews mit Mitschülern 
 
 * Gabriel beim Heimweg abholen
 :PROPERTIES:
-:ETag:     "3592759586747614"
+:ETag:     "3594357769025950"
 :calendar-id: matthiasfuchs01@gmail.com
 :entry-id: 645h1rsjod2ctv09nvlj7vku6r_20270129T121500Z/matthiasfuchs01@gmail.com
 :org-gcal-managed: gcal
@@ -873,7 +592,7 @@ My Future Mappe S.16-17 bzw. S. 19-21 (3 Interessensinterviews mit Mitschülern 
 
 * Gabriel beim Heimweg abholen
 :PROPERTIES:
-:ETag:     "3592759586747614"
+:ETag:     "3594357769025950"
 :calendar-id: matthiasfuchs01@gmail.com
 :entry-id: 645h1rsjod2ctv09nvlj7vku6r_20270205T121500Z/matthiasfuchs01@gmail.com
 :org-gcal-managed: gcal
@@ -884,7 +603,7 @@ My Future Mappe S.16-17 bzw. S. 19-21 (3 Interessensinterviews mit Mitschülern 
 
 * Gabriel abholen
 :PROPERTIES:
-:ETag:     "3593329625056478"
+:ETag:     "3595847652085566"
 :calendar-id: matthiasfuchs01@gmail.com
 :entry-id: 0omfmd5o3f84jklbq4qp1c6o9g_20270119T170000Z/matthiasfuchs01@gmail.com
 :org-gcal-managed: gcal
@@ -895,7 +614,7 @@ My Future Mappe S.16-17 bzw. S. 19-21 (3 Interessensinterviews mit Mitschülern 
 
 * Gabriel abholen
 :PROPERTIES:
-:ETag:     "3593329625056478"
+:ETag:     "3595847652085566"
 :calendar-id: matthiasfuchs01@gmail.com
 :entry-id: 0omfmd5o3f84jklbq4qp1c6o9g_20270126T170000Z/matthiasfuchs01@gmail.com
 :org-gcal-managed: gcal
@@ -906,7 +625,7 @@ My Future Mappe S.16-17 bzw. S. 19-21 (3 Interessensinterviews mit Mitschülern 
 
 * Gabriel abholen
 :PROPERTIES:
-:ETag:     "3593329625056478"
+:ETag:     "3595847652085566"
 :calendar-id: matthiasfuchs01@gmail.com
 :entry-id: 0omfmd5o3f84jklbq4qp1c6o9g_20270202T170000Z/matthiasfuchs01@gmail.com
 :org-gcal-managed: gcal
@@ -917,18 +636,7 @@ My Future Mappe S.16-17 bzw. S. 19-21 (3 Interessensinterviews mit Mitschülern 
 
 * Leopold Karate
 :PROPERTIES:
-:ETag:     "3593329631605790"
-:calendar-id: matthiasfuchs01@gmail.com
-:entry-id: 0kgsfjmhi4eislullom6988if3_20261117T163000Z/matthiasfuchs01@gmail.com
-:org-gcal-managed: gcal
-:END:
-:org-gcal:
-<2026-11-17 Di 17:30-18:45>
-:END:
-
-* Leopold Karate
-:PROPERTIES:
-:ETag:     "3593329631605790"
+:ETag:     "3595847643306814"
 :calendar-id: matthiasfuchs01@gmail.com
 :entry-id: 0kgsfjmhi4eislullom6988if3_20261124T163000Z/matthiasfuchs01@gmail.com
 :org-gcal-managed: gcal
@@ -939,7 +647,7 @@ My Future Mappe S.16-17 bzw. S. 19-21 (3 Interessensinterviews mit Mitschülern 
 
 * Leopold Karate
 :PROPERTIES:
-:ETag:     "3593329631605790"
+:ETag:     "3595847643306814"
 :calendar-id: matthiasfuchs01@gmail.com
 :entry-id: 0kgsfjmhi4eislullom6988if3_20261201T163000Z/matthiasfuchs01@gmail.com
 :org-gcal-managed: gcal
@@ -950,7 +658,7 @@ My Future Mappe S.16-17 bzw. S. 19-21 (3 Interessensinterviews mit Mitschülern 
 
 * Leopold Karate
 :PROPERTIES:
-:ETag:     "3593329631605790"
+:ETag:     "3595847643306814"
 :calendar-id: matthiasfuchs01@gmail.com
 :entry-id: 0kgsfjmhi4eislullom6988if3_20261215T163000Z/matthiasfuchs01@gmail.com
 :org-gcal-managed: gcal
@@ -961,40 +669,7 @@ My Future Mappe S.16-17 bzw. S. 19-21 (3 Interessensinterviews mit Mitschülern 
 
 * Leopold Karate
 :PROPERTIES:
-:ETag:     "3593329631605790"
-:calendar-id: matthiasfuchs01@gmail.com
-:entry-id: 0kgsfjmhi4eislullom6988if3_20261222T163000Z/matthiasfuchs01@gmail.com
-:org-gcal-managed: gcal
-:END:
-:org-gcal:
-<2026-12-22 Di 17:30-18:45>
-:END:
-
-* Leopold Karate
-:PROPERTIES:
-:ETag:     "3593329631605790"
-:calendar-id: matthiasfuchs01@gmail.com
-:entry-id: 0kgsfjmhi4eislullom6988if3_20261229T163000Z/matthiasfuchs01@gmail.com
-:org-gcal-managed: gcal
-:END:
-:org-gcal:
-<2026-12-29 Di 17:30-18:45>
-:END:
-
-* Leopold Karate
-:PROPERTIES:
-:ETag:     "3593329631605790"
-:calendar-id: matthiasfuchs01@gmail.com
-:entry-id: 0kgsfjmhi4eislullom6988if3_20270105T163000Z/matthiasfuchs01@gmail.com
-:org-gcal-managed: gcal
-:END:
-:org-gcal:
-<2027-01-05 Di 17:30-18:45>
-:END:
-
-* Leopold Karate
-:PROPERTIES:
-:ETag:     "3593329631605790"
+:ETag:     "3595847643306814"
 :calendar-id: matthiasfuchs01@gmail.com
 :entry-id: 0kgsfjmhi4eislullom6988if3_20270112T163000Z/matthiasfuchs01@gmail.com
 :org-gcal-managed: gcal
@@ -1005,7 +680,7 @@ My Future Mappe S.16-17 bzw. S. 19-21 (3 Interessensinterviews mit Mitschülern 
 
 * Leopold Karate
 :PROPERTIES:
-:ETag:     "3593329631605790"
+:ETag:     "3595847643306814"
 :calendar-id: matthiasfuchs01@gmail.com
 :entry-id: 0kgsfjmhi4eislullom6988if3_20270119T163000Z/matthiasfuchs01@gmail.com
 :org-gcal-managed: gcal
@@ -1016,7 +691,7 @@ My Future Mappe S.16-17 bzw. S. 19-21 (3 Interessensinterviews mit Mitschülern 
 
 * Leopold Karate
 :PROPERTIES:
-:ETag:     "3593329631605790"
+:ETag:     "3595847643306814"
 :calendar-id: matthiasfuchs01@gmail.com
 :entry-id: 0kgsfjmhi4eislullom6988if3_20270126T163000Z/matthiasfuchs01@gmail.com
 :org-gcal-managed: gcal
@@ -1027,7 +702,7 @@ My Future Mappe S.16-17 bzw. S. 19-21 (3 Interessensinterviews mit Mitschülern 
 
 * Leopold Karate
 :PROPERTIES:
-:ETag:     "3593329631605790"
+:ETag:     "3595847643306814"
 :calendar-id: matthiasfuchs01@gmail.com
 :entry-id: 0kgsfjmhi4eislullom6988if3_20270202T163000Z/matthiasfuchs01@gmail.com
 :org-gcal-managed: gcal
@@ -1038,7 +713,7 @@ My Future Mappe S.16-17 bzw. S. 19-21 (3 Interessensinterviews mit Mitschülern 
 
 * Leopold und Papa Friseur
 :PROPERTIES:
-:ETag:     "3593587638419998"
+:ETag:     "3593959736554046"
 :calendar-id: matthiasfuchs01@gmail.com
 :entry-id: chh30p9o65h6cbb1cgsjcb9kccpm2bb1ccs3gbb565h3co9ocdi32dpn70/matthiasfuchs01@gmail.com
 :org-gcal-managed: gcal
@@ -1049,7 +724,7 @@ My Future Mappe S.16-17 bzw. S. 19-21 (3 Interessensinterviews mit Mitschülern 
 
 * Gabriel Friseur
 :PROPERTIES:
-:ETag:     "3593587670666238"
+:ETag:     "3593959734773886"
 :calendar-id: matthiasfuchs01@gmail.com
 :entry-id: chh66oj66oq3ib9kc8s64b9k6ko3eb9pc9i3eb9lcpi6cphl6oq6cp1l6o/matthiasfuchs01@gmail.com
 :org-gcal-managed: gcal
@@ -1086,6 +761,187 @@ My Future Mappe S.16-17 bzw. S. 19-21 (3 Interessensinterviews mit Mitschülern 
     Außerdem auf dem Arbeitsblatt „Gleichungen“ (haben die Schüler*innen bereits) die Aufgaben 3, 4 sowie 9-16 bearbeiten lassen.  
 
     Anschließend gemeinsam kontrollieren oder die Schüler*innen selbstständig die Lösungen vergleichen lassen. 
+:END:
+
+* Gottesdienst
+:PROPERTIES:
+:calendar-id: matthiasfuchs01@gmail.com
+:org-gcal-managed: org
+:ETag:     "3595575650079102"
+:entry-id: 77a9thb93c9ovp808phjrgdcbo/matthiasfuchs01@gmail.com
+:END:
+:org-gcal:
+<2026-12-20 So 19:00-20:00>
+:END:
+
+
+
+* Leopold Klavier
+:PROPERTIES:
+:ETag:     "3594357746295038"
+:calendar-id: matthiasfuchs01@gmail.com
+:entry-id: 707lfra4eddich650jq200b7ja_20270204T140000Z/matthiasfuchs01@gmail.com
+:org-gcal-managed: gcal
+:END:
+:org-gcal:
+<2027-02-04 Do 15:00-15:45>
+:END:
+
+* Leopold Klavier
+:PROPERTIES:
+:ETag:     "3594357746295038"
+:calendar-id: matthiasfuchs01@gmail.com
+:entry-id: 707lfra4eddich650jq200b7ja_20270211T140000Z/matthiasfuchs01@gmail.com
+:org-gcal-managed: gcal
+:END:
+:org-gcal:
+<2027-02-11 Do 15:00-15:45>
+:END:
+
+* Leopold Klavier
+:PROPERTIES:
+:ETag:     "3594357746295038"
+:calendar-id: matthiasfuchs01@gmail.com
+:entry-id: 707lfra4eddich650jq200b7ja_20270218T140000Z/matthiasfuchs01@gmail.com
+:org-gcal-managed: gcal
+:END:
+:org-gcal:
+<2027-02-18 Do 15:00-15:45>
+:END:
+
+* Gabriel in Schule bringen
+:PROPERTIES:
+:ETag:     "3594357755226238"
+:calendar-id: matthiasfuchs01@gmail.com
+:entry-id: 12dj0fig66qo84pgsehn38nr5k_20270205T060000Z/matthiasfuchs01@gmail.com
+:org-gcal-managed: gcal
+:END:
+:org-gcal:
+<2027-02-05 Fr 07:00-07:30>
+:END:
+
+* Gabriel in Schule bringen
+:PROPERTIES:
+:ETag:     "3594357755226238"
+:calendar-id: matthiasfuchs01@gmail.com
+:entry-id: 12dj0fig66qo84pgsehn38nr5k_20270212T060000Z/matthiasfuchs01@gmail.com
+:org-gcal-managed: gcal
+:END:
+:org-gcal:
+<2027-02-12 Fr 07:00-07:30>
+:END:
+
+* Gabriel in Schule bringen
+:PROPERTIES:
+:ETag:     "3594357755226238"
+:calendar-id: matthiasfuchs01@gmail.com
+:entry-id: 12dj0fig66qo84pgsehn38nr5k_20270219T060000Z/matthiasfuchs01@gmail.com
+:org-gcal-managed: gcal
+:END:
+:org-gcal:
+<2027-02-19 Fr 07:00-07:30>
+:END:
+
+* Gabriel beim Heimweg abholen
+:PROPERTIES:
+:ETag:     "3594357769025950"
+:calendar-id: matthiasfuchs01@gmail.com
+:entry-id: 645h1rsjod2ctv09nvlj7vku6r_20270212T121500Z/matthiasfuchs01@gmail.com
+:org-gcal-managed: gcal
+:END:
+:org-gcal:
+<2027-02-12 Fr 13:15-13:45>
+:END:
+
+* Gabriel beim Heimweg abholen
+:PROPERTIES:
+:ETag:     "3594357769025950"
+:calendar-id: matthiasfuchs01@gmail.com
+:entry-id: 645h1rsjod2ctv09nvlj7vku6r_20270219T121500Z/matthiasfuchs01@gmail.com
+:org-gcal-managed: gcal
+:END:
+:org-gcal:
+<2027-02-19 Fr 13:15-13:45>
+:END:
+
+* Leopold Karate
+:PROPERTIES:
+:ETag:     "3594357777172958"
+:calendar-id: matthiasfuchs01@gmail.com
+:entry-id: 1r350trtg24gkilcajl9teap20_20270212T153000Z/matthiasfuchs01@gmail.com
+:org-gcal-managed: gcal
+:END:
+:org-gcal:
+<2027-02-12 Fr 16:30-17:30>
+:END:
+
+* Leopold Karate
+:PROPERTIES:
+:ETag:     "3594357777172958"
+:calendar-id: matthiasfuchs01@gmail.com
+:entry-id: 1r350trtg24gkilcajl9teap20_20270219T153000Z/matthiasfuchs01@gmail.com
+:org-gcal-managed: gcal
+:END:
+:org-gcal:
+<2027-02-19 Fr 16:30-17:30>
+:END:
+
+* Leopold Karate
+:PROPERTIES:
+:ETag:     "3595847643306814"
+:calendar-id: matthiasfuchs01@gmail.com
+:entry-id: 0kgsfjmhi4eislullom6988if3_20270209T163000Z/matthiasfuchs01@gmail.com
+:org-gcal-managed: gcal
+:END:
+:org-gcal:
+<2027-02-09 Di 17:30-18:45>
+:END:
+
+* Leopold Karate
+:PROPERTIES:
+:ETag:     "3595847643306814"
+:calendar-id: matthiasfuchs01@gmail.com
+:entry-id: 0kgsfjmhi4eislullom6988if3_20270216T163000Z/matthiasfuchs01@gmail.com
+:org-gcal-managed: gcal
+:END:
+:org-gcal:
+<2027-02-16 Di 17:30-18:45>
+:END:
+
+* Gabriel abholen
+:PROPERTIES:
+:ETag:     "3595847652085566"
+:calendar-id: matthiasfuchs01@gmail.com
+:entry-id: 0omfmd5o3f84jklbq4qp1c6o9g_20270209T170000Z/matthiasfuchs01@gmail.com
+:org-gcal-managed: gcal
+:END:
+:org-gcal:
+<2027-02-09 Di 18:00-18:45>
+:END:
+
+* Gabriel abholen
+:PROPERTIES:
+:ETag:     "3595847652085566"
+:calendar-id: matthiasfuchs01@gmail.com
+:entry-id: 0omfmd5o3f84jklbq4qp1c6o9g_20270216T170000Z/matthiasfuchs01@gmail.com
+:org-gcal-managed: gcal
+:END:
+:org-gcal:
+<2027-02-16 Di 18:00-18:45>
+:END:
+
+* Adventfeier Leopold VS Grödig
+:PROPERTIES:
+:calendar-id: matthiasfuchs01@gmail.com
+:org-gcal-managed: org
+:ETag:     "3595848143387262"
+:entry-id: bpiq9ofjrcq22qp74ec7g812tg/matthiasfuchs01@gmail.com
+:END:
+:org-gcal:
+<2026-12-22 Di 17:30-18:30>
+
+Leopold spielt Klavier (Kling Glöckchen)
+und singt / tanzt im Chor
 :END:
 
 

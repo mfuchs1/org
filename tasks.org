@@ -95,7 +95,7 @@ CLOSED: [2026-12-07 Mo 16:45]
 <%%(memq (calendar-day-of-week date) '(6))>
     
 ** Bibel lesen (Podcast) 16:30-17:00
-SCHEDULED: <2026-12-18 Fr .+1d>
+SCHEDULED: <2026-12-23 Mi .+1d>
 :PROPERTIES:
 :LAST_REPEAT: [2026-12-17 Do 22:55]
 :END:
@@ -139,7 +139,7 @@ SCHEDULED: <2026-12-18 Fr .+1d>
 :END:
 
 ** Beten / Lesen 20:00-21:00
-SCHEDULED: <2026-12-18 Fr .+1d>
+SCHEDULED: <2026-12-23 Mi .+1d>
 :PROPERTIES:
 :LAST_REPEAT: [2026-12-06 So 23:38]
 :END:
@@ -196,12 +196,12 @@ Worauf ist zu achten?
 ** Donnerstag
 
 *** EG 09:30-09:45
-<%%(org-class 2026 9 17 2027 7 8 4 44)>
+<%%(org-class 2026 9 17 2027 7 8 4 52)>
 
 ** Freitag
 
 *** OG 11:30-11:40
-<%%(org-class 2026 9 18 2027 7 9 5 44)>
+<%%(org-class 2026 9 18 2027 7 9 5 52)>
 
 * Stundenplan                                                  
 :PROPERTIES:
@@ -275,45 +275,45 @@ Hier der neue Stundenplan in Mattsee:
 [[denote:20260820T230027][A Klasse 2023-27 Mattsee]]
 
 *** 3a 12:35-13:25                                                     :3a:
-<%%(org-class 2026 9 16 2027 7 7 3 44)>
+<%%(org-class 2026 9 16 2027 7 7 3 52)>
 [[denote:20250913T110759][A Klasse 2024-28 Mattsee]]
 
 
 ** Donnerstag
 
 *** 4b 07:45-08:35                                                     :4b:
-<%%(org-class 2026 9 17 2027 7 8 4 44)>
+<%%(org-class 2026 9 17 2027 7 8 4 52)>
 [[denote:20260820T230122][B Klasse 2023-27 Mattsee]]
 
 *** 2b 08:40-09:30                                                     :2b:
-<%%(org-class 2026 9 17 2027 7 8 4 51)>
+<%%(org-class 2026 9 17 2027 7 8 4 52)>
 [[denote:20250913T110647][B Klasse 2025-29 Mattsee]]
 
 *** 3b 09:45-10:35                                                     :3b:
-<%%(org-class 2026 9 17 2027 7 8 4 44)>
+<%%(org-class 2026 9 17 2027 7 8 4 52)>
 [[denote:20260820T225912][B Klasse 2024-28 Mattsee]]
 
 *** 1c 11:40-12:30                                                     :1c:
-<%%(org-class 2026 9 17 2027 7 8 4 44)>
+<%%(org-class 2026 9 17 2027 7 8 4 52)>
 [[denote:20260820T225651][C Klasse 2026-30 Mattsee]]
 
 *** 3a 12:35-13:25                                                     :3a:
-<%%(org-class 2026 9 17 2027 7 8 4 44)>
+<%%(org-class 2026 9 17 2027 7 8 4 52)>
 [[denote:20250913T110759][A Klasse 2024-28 Mattsee]]
 
 *** 2a 14:10-15:00                                                     :2a:
-<%%(org-class 2026 9 17 2027 7 8 4)>
+<%%(org-class 2026 9 17 2027 7 8 4 52)>
 [[denote:20260820T225753][A Klasse 2025-29 Mattsee]]
 
 *** 2c 15:05-15:55                                                     :2c:
-<%%(org-class 2026 9 17 2027 7 8 4 51)>
+<%%(org-class 2026 9 17 2027 7 8 4 52)>
 [[denote:20250913T110721][C Klasse 2025-29 Mattsee]]
 
 
 ** Freitag
 
 *** 1a 11:40-12:30                                                     :1a:
-<%%(org-class 2026 9 18 2027 7 9 5 50)>
+<%%(org-class 2026 9 18 2027 7 9 5 52)>
 [[denote:20260820T225259][A Klasse 2026-30 Mattsee]]
 
 
